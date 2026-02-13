@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Beloved Queen ❤️</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Elegant Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Galada&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: url('bg.jpg') no-repeat center center/cover;
+  background-attachment: fixed;
+  font-family: 'Playfair Display', serif;
+  color: white;
+}
+
+/* Overlay */
+.overlay {
+  background: rgba(0,0,0,0.65);
+}
+
+/* Fonts */
+.royal {
+  font-family: 'Great Vibes', cursive;
+}
+
+.galada {
+  font-family: "Galada", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.atma {
+  font-family: "Atma", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* Glass Card */
+.glass {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Fade Animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1.5s ease;
+}
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Rose Petals */
+.petal {
+  position: fixed;
+  top: -20px;
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+/* Buttons */
+.love-btn {
+  background: linear-gradient(135deg,#ff4d6d,#ff8fa3);
+  box-shadow: 0 10px 30px rgba(255,77,109,0.5);
+  transition: 0.4s;
+}
+.love-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 15px 40px rgba(255,77,109,0.8);
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay min-h-screen">
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating Petals -->
+<script>
+for (let i = 0; i < 30; i++) {
+  const petal = document.createElement("div");
+  petal.innerHTML = "🌹";
+  petal.classList.add("petal");
+  petal.style.left = Math.random() * 100 + "vw";
+  petal.style.animationDuration = (5 + Math.random() * 5) + "s";
+  document.body.appendChild(petal);
+}
+</script>
+
+<!-- ENGLISH LOVE LETTER -->
+<section class="mb-8 min-h-screen flex items-center justify-center px-6">
+  <div class="glass p-10 rounded-3xl max-w-3xl fade-up text-center">
+
+    <h1 class="royal text-6xl md:text-7xl text-pink-400 mb-10">
+      My Beloved Queen
+    </h1>
+
+    <div class="space-y-6 text-lg md:text-xl leading-relaxed text-gray-200">
+
+      <p>
+        From the quietest corners of my heart to the loudest beats of my soul,
+        you reign supreme. You are not simply the love of my life —
+        you are the poetry my heart always longed to write.
+      </p>
+
+      <p>
+        In your presence, time softens. The world slows.
+        Even silence feels beautiful when shared with you.
+        Your smile carries warmth that the sun would envy,
+        and your eyes hold galaxies I could get lost in forever.
+      </p>
+
+      <p>
+        Loving you is not a decision —
+        it is a destiny written into every breath I take.
+        In every lifetime, in every universe,
+        I would still search for you…
+        and I would still choose you.
+      </p>
+
+      <p class="text-pink-300 text-xl">
+        My heart is yours. Completely. Eternally.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- BENGALI LOVE LETTER -->
+<section class="min-h-screen flex items-center justify-center px-6">
+  <div class="glass p-10 rounded-3xl max-w-3xl fade-up text-center">
+
+    <div class="atma mt-6 space-y-6 text-lg md:text-xl leading-relaxed text-gray-200">
+
+      <p class="galada text-pink-300 text-3xl">
+        প্রিয়তমা প্রকৃতি,
+      </p>
+
+      <p>
+        তোমাকে ভালোবাসা আমার জন্য কোনো সিদ্ধান্ত নয়,
+        এটা আমার জীবনের সবচেয়ে সুন্দর সত্য।
+        তুমি আসার পর পৃথিবীটা যেন অন্যরকম হয়ে গেছে —
+        নরম, শান্ত, আর অনেক বেশি রঙিন।
+      </p>
+
+      <p>
+        তোমার হাসির মধ্যে আমি আমার শান্তি খুঁজে পাই,
+        তোমার চোখের দিকে তাকালে মনে হয়
+        পুরো একটা আকাশ আমার সামনে খুলে গেছে।
+        তোমার পাশে থাকলে সময় ধীরে চলে,
+        আর দূরে থাকলে প্রতিটা মুহূর্ত তোমাকেই খোঁজে।
+      </p>
+
+      <p>
+        তুমি শুধু আমার ভালোবাসা নও —
+        তুমি আমার আশ্রয়,
+        আমার সাহস,
+        আমার ভবিষ্যৎ।
+      </p>
+
+      <p>
+        এই জীবন হোক বা আরেকটা জীবন,
+        প্রতিবারই আমি তোমাকেই খুঁজে নেবো,
+        প্রতিবারই তোমাকেই বেছে নেবো।
+      </p>
+
+      <p class="text-pink-300">
+        আমার হৃদয়টা সম্পূর্ণ তোমার।
+        আজ, কাল, আর চিরকাল।
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABNORMAL 2x2 PHOTO GRID WITH HOVER EFFECTS -->
+<section class="py-24 px-6 fade-up">
+  <h2 class="text-4xl text-center text-pink-300 mb-16">
+    Our Beautiful Memories
+  </h2>
+
+  <div class="grid grid-cols-2 gap-6 max-w-4xl mx-auto">
+
+    <img src="photo1.jpg" 
+         class="w-full h-80 object-cover rounded-2xl transform rotate-6 hover:scale-105 hover:-translate-y-2 transition-all duration-500 shadow-lg">
+
+    <img src="photo2.jpg" 
+         class="w-full h-80 object-cover rounded-2xl transform -rotate-6 hover:scale-105 hover:-translate-y-2 transition-all duration-500 shadow-lg">
+
+    <img src="photo3.jpg" 
+         class="w-full h-80 object-cover rounded-2xl transform -rotate-6 hover:scale-105 hover:-translate-y-2 transition-all duration-500 shadow-lg">
+
+    <img src="photo4.jpg" 
+         class="w-full h-80 object-contain rounded-2xl transform rotate-6 hover:scale-105 hover:-translate-y-2 transition-all duration-500 shadow-lg">
+
+  </div>
+</section>
+
+<!-- PROPOSAL SECTION -->
+<section class="py-32 text-center fade-up">
+
+  <div class="glass p-12 rounded-3xl max-w-2xl mx-auto">
+
+    <h2 class="royal text-5xl text-pink-300 mb-6">
+      One Question...
+    </h2>
+
+    <p class="text-xl text-gray-200 mb-10">
+      In this lifetime and every lifetime after,
+      will you continue to walk beside me?
+    </p>
+
+    <div class="flex justify-center gap-6">
+      <button id="yesBtn"
+        class="love-btn text-white px-10 py-4 rounded-full text-xl">
+        YES ❤️
+      </button>
+
+      <button id="noBtn"
+        class="bg-gray-300 px-10 py-4 rounded-full text-xl">
+        NO 😢
+      </button>
+    </div>
+
+    <div id="finalLove" class="hidden mt-10 text-4xl text-pink-300 font-semibold">
+      You just made me the happiest person alive! 💖💖💖
+    </div>
+
+  </div>
+
+</section>
+</div>
+
+<script>
+// Scroll fade animation (keep existing)
+const faders = document.querySelectorAll(".fade-up");
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+});
+faders.forEach(el => observer.observe(el));
+
+// Proposal buttons
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+const finalLove = document.getElementById("finalLove");
+
+// YES click
+yesBtn.addEventListener("click", () => {
+  finalLove.classList.remove("hidden");
+  
+  // Heart explosion
+  for(let i=0; i<30; i++){
+    const heart = document.createElement("div");
+    heart.innerHTML = "❤️";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.top = Math.random()*100 + "vh";
+    heart.style.fontSize = (20+Math.random()*30)+"px";
+    heart.style.zIndex = 1000;
+    document.body.appendChild(heart);
+
+    heart.animate([
+      { transform: "translateY(0) scale(1)", opacity:1 },
+      { transform: "translateY(-200px) scale(1.5)", opacity:0 }
+    ], { duration: 2000 + Math.random()*1000, easing: "ease-out" });
+
+    setTimeout(()=>heart.remove(), 3000);
+  }
+});
+
+// NO hover (run away effect)
+noBtn.addEventListener("mouseover", () => {
+  const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+  const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+  noBtn.style.position = "absolute";
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
